@@ -1,0 +1,12 @@
+{
+  "name": "Run Tests on Save",
+  "description": "Automatically runs tests for modified files when saved",
+  "trigger": "onFileSave",
+  "filePattern": "**/*.{ts,tsx}",
+  "excludePattern": "**/*.test.{ts,tsx}",
+  "action": {
+    "type": "command",
+    "command": "npm test -- --run --reporter=verbose"
+  },
+  "enabled": true
+}

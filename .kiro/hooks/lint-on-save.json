@@ -1,0 +1,12 @@
+{
+  "name": "Lint and Format on Save",
+  "description": "Runs ESLint and Prettier on saved files to maintain code quality",
+  "trigger": "onFileSave",
+  "filePattern": "**/*.{ts,tsx,js,jsx}",
+  "excludePattern": "{node_modules/**,dist/**,build/**}",
+  "action": {
+    "type": "command",
+    "command": "npx eslint --fix"
+  },
+  "enabled": true
+}

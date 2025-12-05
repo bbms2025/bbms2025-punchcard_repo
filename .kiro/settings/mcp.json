@@ -1,0 +1,20 @@
+{
+  "mcpServers": {
+    "code-executor": {
+      "command": "npx",
+      "args": [
+        "@modelcontextprotocol/server-code-executor"
+      ],
+      "env": {
+        "EXECUTION_TIMEOUT": "5000",
+        "MAX_MEMORY": "128MB",
+        "FASTMCP_LOG_LEVEL": "ERROR"
+      },
+      "disabled": false,
+      "autoApprove": [
+        "execute_code",
+        "validate_syntax"
+      ]
+    }
+  }
+}
