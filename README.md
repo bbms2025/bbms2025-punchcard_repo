@@ -58,7 +58,7 @@ Each level offers 6 AI-generated subjects across diverse domains:
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/punchcard-ai.git
+git clone [https://github.com/yourusername/punchcard-ai.git](https://github.com/bbms2025/bbms2025-punchcard_repo.git)
 cd punchcard-ai
 
 # Install dependencies
